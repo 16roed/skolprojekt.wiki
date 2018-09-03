@@ -1,0 +1,1 @@
+Första året hade jag och en klasskamrat i uppgift att bygga en arkadmaskin som man kan spela pong på. Jag var ansvarig för själva pong spelet och arkadmaskinen var kamratens ansvar. Pong spelet utvecklades i JavaScript och befinner sig på en html sida, den är för nuvarande uppladdad på skolservern.
